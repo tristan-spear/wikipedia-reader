@@ -1,4 +1,2 @@
 # wikipedia_reader
-
-A new Flutter project.
-# wikipedia-reader
+This Flutter project pages the Wikipedia API, and shows dispalys a random article summary.
