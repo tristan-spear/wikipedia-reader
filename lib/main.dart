@@ -17,15 +17,8 @@ class MainApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    
-    final viewModel = ArticleViewModel(ArticleModel());
 
-    return MaterialApp(
-      home: Scaffold(
-        appBar: AppBar(title: const Text('Wikipedia Flutter')),
-        body: const Center(child: Text('Check console for aticle data.')),
-      ),
-    );
+    return const MaterialApp(home: ArticleView());
   }
 }
 
